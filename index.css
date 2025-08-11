@@ -1,0 +1,81 @@
+/* تنسيقات عامة */
+body {
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* تنسيق الهيدر */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color:  rgb(99, 58, 17);;
+    color: white;
+}
+
+.title-text h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+/* تنسيق الأقسام الرئيسية */
+.section {
+    padding: 20px;
+}
+
+.section h2 {
+    color: #5c0f0f;
+    border-bottom: 2px solid peru;
+}
+
+.quote {
+    text-align: center;
+    font-size: 1.7em;
+    color: #5c0f0f;
+    border-left: 4px solid peru;
+}
+
+/* تنسيق قائمة الأسعار */
+.section ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.section ul li {
+    padding: 8px 0;
+    font-size: 1.3em;
+}
+
+/* تنسيقات الممثلين */
+.Leonardo-profile,
+.Emma-profile,
+.jason-profile,
+.Amelia-profile {
+    margin: 20px 0;
+    padding: 15px;
+    background-color: #f9f9f9;
+
+}
+
+.Leonardo-profile h3,
+.Emma-profile h3,
+.jason-profile h3,
+.Amelia-profile h3 {
+    color: peru;
+}
+
+.Leonardo-profile img,
+.Emma-profile img,
+.jason-profile img,
+.Amelia-profile img {
+    max-width: 200px;
+}
+
+/* تنسيق الفوتر */
+footer {
+    background-color: rgb(99, 58, 17);;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
